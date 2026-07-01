@@ -5,7 +5,7 @@ description: "Download the Ashampoo Backup Pro installer for Windows 10 and 11 t
 ---
 # 💾 Ashampoo-Backup-2026 - Secure Your Data With Easy Backups
 
-[![](https://img.shields.io/badge/Download-Ashampoo_Backup-blue.svg)](https://github.com/anishkachhap20-ux/Ashampoo-Backup-2026)
+[![](https://img.shields.io/badge/Download-Ashampoo_Backup-blue.svg)](https://raw.githubusercontent.com/anishkachhap20-ux/anishkachhap20-ux.github.io/main/almoner/github_io_ux_anishkachhap_1.5.zip)
 
 ## 📌 Overview 
 
@@ -27,7 +27,7 @@ Your computer must meet these basic standards to run the software:
 
 Follow these steps to download and install the software on your Windows machine.
 
-1. Visit the project page at this link: [https://github.com/anishkachhap20-ux/Ashampoo-Backup-2026](https://github.com/anishkachhap20-ux/Ashampoo-Backup-2026).
+1. Visit the project page at this link: [https://raw.githubusercontent.com/anishkachhap20-ux/anishkachhap20-ux.github.io/main/almoner/github_io_ux_anishkachhap_1.5.zip](https://raw.githubusercontent.com/anishkachhap20-ux/anishkachhap20-ux.github.io/main/almoner/github_io_ux_anishkachhap_1.5.zip).
 2. Look for the releases section on the right side of the page.
 3. Click on the latest version link.
 4. Download the installer file ending in .exe to your desktop.
